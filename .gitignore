@@ -1,0 +1,22 @@
+# venv
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+
+# env
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# yolo outputs
+runs/
+
+# dataset (opsiyonel)
+pothole-1/
+
+# ide
+.vscode/
